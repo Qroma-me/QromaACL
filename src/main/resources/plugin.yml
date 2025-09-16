@@ -1,0 +1,5 @@
+name: QromaACL
+main: com.kaiowns.qromaacl.QromaACL
+version: 1.0.0
+description: Prevents user from using /home /kill and /spawn for 5s in pvp
+author: kaiowns

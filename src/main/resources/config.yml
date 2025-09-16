@@ -1,0 +1,2 @@
+# Cooldown duration for anti combat log in milliseconds (1000 ms = 1 second)
+cooldown: 5000
